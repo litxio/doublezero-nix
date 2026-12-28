@@ -49,11 +49,11 @@ let
 
 in stdenv.mkDerivation rec {
   pname = "doublezero";
-  version = "0.52.0";
+  version = "0.53.0";
 
   src = fetchurl {
-    url = "https://dl.cloudsmith.io/public/malbeclabs/doublezero/deb/debian/pool/any-version/main/d/do/doublezero_0.52.0-1/doublezero-mainnet-beta_0.52.0_amd64.deb";
-    sha256 = "36a908b3c7df63eab336d526d8bc723432d28bb3f923c21c59a63e5b042b4b8f";
+    url = "https://dl.cloudsmith.io/public/malbeclabs/doublezero/deb/debian/pool/any-version/main/d/do/doublezero_0.53.0-1/doublezero-mainnet-beta_0.53.0_amd64.deb";
+    sha256 = "a5795ec742b7f0bf42b453d339514d4b168957dd8b3ac817ca7ebd7c4124028b";
   };
 
   nativeBuildInputs = [
